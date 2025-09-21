@@ -1,10 +1,7 @@
 ﻿using System;
 
 class Program
-{
-    static void Main()
-    {
-        Console.WriteLine("login tjek");
+{ static void Main() { Console.WriteLine("login tjek");
         Console.Write("Indtast dit brugernavn: ");
         string username = Console.ReadLine() ?? string.Empty;
         Console.Write("Indtast dit kodeord: ");
@@ -16,6 +13,4 @@ class Program
         Console.WriteLine();
         Console.WriteLine($"administrator: {isAdmin}");
         Console.WriteLine($"Brugernavnet er godkendt: {validUsername}");
-        Console.WriteLine($"Adgangskoden er godkendt: {validPassword}");
-    }
-}
+        Console.WriteLine($"Adgangskoden er godkendt: {validPassword}"); } }
